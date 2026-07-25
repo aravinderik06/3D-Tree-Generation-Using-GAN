@@ -1,0 +1,21 @@
+# Python cache and local artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Large generated outputs
+*.pth
+*.npy
+*.npz
+*.pt
+*.pkl
+*.bin
+*.blend
+
+# Project-specific generated folders
+checkpoints/
+dataset/
+gan_generated_trees/
+meshes/
+results images/
