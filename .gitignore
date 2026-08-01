@@ -3,8 +3,29 @@ __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+*.egg-info/
 
-# Large generated outputs
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment and local config
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Large generated outputs and model artifacts
 *.pth
 *.npy
 *.npz
@@ -12,6 +33,8 @@ __pycache__/
 *.pkl
 *.bin
 *.blend
+*.obj
+*.ply
 
 # Project-specific generated folders
 checkpoints/
@@ -19,3 +42,5 @@ dataset/
 gan_generated_trees/
 meshes/
 results images/
+outputs/
+models/
